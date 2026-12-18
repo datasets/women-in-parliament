@@ -9,6 +9,7 @@ Standard library only. Run: python3 scripts/build.py
 import csv
 import json
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -17,10 +18,16 @@ UA = "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.i
 API = "https://api.worldbank.org/v2/"
 
 
-def get(path):
-    req = urllib.request.Request(API + path, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.loads(r.read())
+def get(path, tries=4):
+    for i in range(1, tries + 1):
+        try:
+            req = urllib.request.Request(API + path, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return json.loads(r.read())
+        except Exception:
+            if i == tries:
+                raise
+            time.sleep(30 * i)
 
 
 def main():
@@ -30,7 +37,8 @@ def main():
     agg = {c["id"] for c in countries if c["region"]["value"] == "Aggregates"}
     rows_c, rows_r = [], []
     for x in data:
-        code, v = x["countryiso3code"], x["value"]
+        # Income-group aggregates come with an empty ISO3 code; use the World Bank id.
+        code, v = x["countryiso3code"] or x["country"]["id"], x["value"]
         if v is None or not code or code not in info:
             continue
         rec = [x["country"]["value"], code, int(x["date"]), f"{v:.2f}"]

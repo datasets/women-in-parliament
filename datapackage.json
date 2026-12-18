@@ -165,8 +165,8 @@
             "as": "pct"
           },
           {
-            "calculate": "toNumber(datum.year)",
-            "as": "yr"
+            "calculate": "datum.code == 'MEA' ? 'Middle East, N. Africa, Afghanistan, Pakistan' : datum.group",
+            "as": "Group"
           },
           {
             "calculate": "datum.code == 'MEA' ? 'Middle East and North Africa' : datum.group",
@@ -211,7 +211,7 @@
               "World",
               "Sub-Saharan Africa",
               "East Asia & Pacific",
-              "Middle East and North Africa",
+              "Middle East, N. Africa, Afghanistan, Pakistan",
               "South Asia"
             ]
           },
