@@ -478,6 +478,35 @@ Heavily indebted poor countries (HIPC),HPC,2022,26.58
 Heavily indebted poor countries (HIPC),HPC,2023,27.30
 Heavily indebted poor countries (HIPC),HPC,2024,27.27
 Heavily indebted poor countries (HIPC),HPC,2025,27.42
+High income,HIC,1997,15.52
+High income,HIC,1998,15.62
+High income,HIC,1999,16.82
+High income,HIC,2000,17.71
+High income,HIC,2001,17.63
+High income,HIC,2002,18.32
+High income,HIC,2003,18.79
+High income,HIC,2004,19.45
+High income,HIC,2005,19.85
+High income,HIC,2006,20.33
+High income,HIC,2007,21.22
+High income,HIC,2008,21.43
+High income,HIC,2009,21.89
+High income,HIC,2010,21.98
+High income,HIC,2011,22.51
+High income,HIC,2012,23.03
+High income,HIC,2013,24.39
+High income,HIC,2014,24.76
+High income,HIC,2015,25.35
+High income,HIC,2016,25.36
+High income,HIC,2017,26.78
+High income,HIC,2018,27.44
+High income,HIC,2019,28.54
+High income,HIC,2020,29.49
+High income,HIC,2021,30.10
+High income,HIC,2022,30.15
+High income,HIC,2023,30.34
+High income,HIC,2024,30.91
+High income,HIC,2025,31.22
 IBRD only,IBD,1997,9.39
 IBRD only,IBD,1998,12.84
 IBRD only,IBD,1999,12.76
@@ -787,6 +816,63 @@ Low & middle income,LMY,2022,24.92
 Low & middle income,LMY,2023,25.20
 Low & middle income,LMY,2024,25.37
 Low & middle income,LMY,2025,25.56
+Low income,LIC,1997,11.21
+Low income,LIC,1998,10.64
+Low income,LIC,2000,12.42
+Low income,LIC,2001,12.72
+Low income,LIC,2002,13.86
+Low income,LIC,2003,12.96
+Low income,LIC,2004,14.54
+Low income,LIC,2005,16.72
+Low income,LIC,2006,17.07
+Low income,LIC,2007,17.23
+Low income,LIC,2008,17.28
+Low income,LIC,2009,16.84
+Low income,LIC,2010,17.85
+Low income,LIC,2011,19.49
+Low income,LIC,2012,19.82
+Low income,LIC,2013,20.30
+Low income,LIC,2014,19.45
+Low income,LIC,2015,21.66
+Low income,LIC,2016,21.93
+Low income,LIC,2017,22.12
+Low income,LIC,2018,21.96
+Low income,LIC,2019,22.06
+Low income,LIC,2020,22.67
+Low income,LIC,2021,24.16
+Low income,LIC,2022,24.17
+Low income,LIC,2023,24.43
+Low income,LIC,2024,24.46
+Low income,LIC,2025,24.78
+Lower middle income,LMC,1997,6.22
+Lower middle income,LMC,1998,6.88
+Lower middle income,LMC,1999,7.68
+Lower middle income,LMC,2000,7.19
+Lower middle income,LMC,2001,8.09
+Lower middle income,LMC,2002,9.76
+Lower middle income,LMC,2003,10.19
+Lower middle income,LMC,2004,10.66
+Lower middle income,LMC,2005,12.41
+Lower middle income,LMC,2006,12.39
+Lower middle income,LMC,2007,13.81
+Lower middle income,LMC,2008,15.74
+Lower middle income,LMC,2009,16.66
+Lower middle income,LMC,2010,16.43
+Lower middle income,LMC,2011,16.87
+Lower middle income,LMC,2012,17.54
+Lower middle income,LMC,2013,18.19
+Lower middle income,LMC,2014,19.97
+Lower middle income,LMC,2015,20.56
+Lower middle income,LMC,2016,20.25
+Lower middle income,LMC,2017,20.36
+Lower middle income,LMC,2018,20.22
+Lower middle income,LMC,2019,20.15
+Lower middle income,LMC,2020,22.22
+Lower middle income,LMC,2021,22.41
+Lower middle income,LMC,2022,23.35
+Lower middle income,LMC,2023,23.43
+Lower middle income,LMC,2024,23.25
+Lower middle income,LMC,2025,23.63
 "Middle East, North Africa, Afghanistan & Pakistan",MEA,1997,3.87
 "Middle East, North Africa, Afghanistan & Pakistan",MEA,1998,3.51
 "Middle East, North Africa, Afghanistan & Pakistan",MEA,2002,7.45
@@ -1225,3 +1311,31 @@ Sub-Saharan Africa (excluding high income),SSA,2022,26.35
 Sub-Saharan Africa (excluding high income),SSA,2023,27.05
 Sub-Saharan Africa (excluding high income),SSA,2024,26.90
 Sub-Saharan Africa (excluding high income),SSA,2025,27.03
+Upper middle income,UMC,1998,15.03
+Upper middle income,UMC,1999,14.73
+Upper middle income,UMC,2000,14.49
+Upper middle income,UMC,2001,14.47
+Upper middle income,UMC,2002,15.86
+Upper middle income,UMC,2003,15.49
+Upper middle income,UMC,2004,16.27
+Upper middle income,UMC,2005,15.68
+Upper middle income,UMC,2006,16.55
+Upper middle income,UMC,2007,17.41
+Upper middle income,UMC,2008,17.87
+Upper middle income,UMC,2009,18.84
+Upper middle income,UMC,2010,18.86
+Upper middle income,UMC,2011,19.50
+Upper middle income,UMC,2012,21.16
+Upper middle income,UMC,2013,22.09
+Upper middle income,UMC,2014,22.46
+Upper middle income,UMC,2015,22.63
+Upper middle income,UMC,2016,23.56
+Upper middle income,UMC,2017,23.71
+Upper middle income,UMC,2018,24.70
+Upper middle income,UMC,2019,25.31
+Upper middle income,UMC,2020,25.57
+Upper middle income,UMC,2021,25.88
+Upper middle income,UMC,2022,26.15
+Upper middle income,UMC,2023,26.55
+Upper middle income,UMC,2024,26.91
+Upper middle income,UMC,2025,26.95

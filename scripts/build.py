@@ -35,10 +35,11 @@ def main():
     countries = get("country?format=json&per_page=400")[1]
     info = {c["id"]: c for c in countries}
     agg = {c["id"] for c in countries if c["region"]["value"] == "Aggregates"}
+    iso2 = {c["iso2Code"]: c["id"] for c in countries}
     rows_c, rows_r = [], []
     for x in data:
-        # Income-group aggregates come with an empty ISO3 code; use the World Bank id.
-        code, v = x["countryiso3code"] or x["country"]["id"], x["value"]
+        # Income-group aggregates come with an empty ISO3 code; map their 2-letter id.
+        code, v = x["countryiso3code"] or iso2.get(x["country"]["id"], ""), x["value"]
         if v is None or not code or code not in info:
             continue
         rec = [x["country"]["value"], code, int(x["date"]), f"{v:.2f}"]
