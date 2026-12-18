@@ -165,12 +165,12 @@
             "as": "pct"
           },
           {
-            "calculate": "datum.code == 'MEA' ? 'Middle East, N. Africa, Afghanistan, Pakistan' : datum.area",
-            "as": "Area"
+            "calculate": "isDate(datum.year) ? year(datum.year) : toNumber(datum.year)",
+            "as": "yr"
           },
           {
-            "calculate": "datum.code == 'MEA' ? 'Middle East and North Africa' : datum.group",
-            "as": "Group"
+            "calculate": "datum.code == 'MEA' ? 'Middle East, N. Africa, Afghanistan, Pakistan' : datum.area",
+            "as": "Area"
           }
         ],
         "mark": {
