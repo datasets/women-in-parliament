@@ -12,7 +12,7 @@ Women hold 27% of the seats in the world's national parliaments, up from 12% in 
 - `data/countries.csv`: one row per country and year (184 countries in 2025): the percentage of seats held by women, with the country's World Bank region and income group.
 - `data/regions.csv`: the same for the world, World Bank regions and income groups.
 
-The figures cover the lower or single house only, and are as of a reference date each year (IPU reports the position at 1 January or the latest election). Many countries use quotas (Rwanda, Mexico and Bolivia among them); in some, such as Cuba, Nicaragua and the UAE, the legislature has limited power or members are partly appointed, so a high share does not always mean women have more power. A country is missing in years when its parliament was dissolved or suspended.
+The figures cover the lower or single house only,, as of a reference date in each year. Many countries use quotas (Rwanda, Mexico and Bolivia among them); in some, such as Cuba, Nicaragua and the UAE, the legislature has limited power or members are partly appointed, so a high share does not always mean women have more power. A country is missing in years when its parliament was dissolved or suspended.
 
 ## Source and licence
 
