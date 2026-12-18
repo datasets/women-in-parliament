@@ -1,0 +1,247 @@
+{
+  "name": "women-in-parliament",
+  "title": "Women in National Parliaments by Country, 1997-2025",
+  "description": "The share of seats held by women in the lower or single house of each country's national parliament, every year from 1997 to 2025, with world and regional averages. Women hold 27% of seats worldwide, up from 12% in 1997. Seven countries, led by Rwanda (64%), have at least half; Oman, Tuvalu and Yemen have no women members. From the Inter-Parliamentary Union, via the World Bank, updated as new figures appear.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "women in parliament",
+    "gender equality",
+    "women MPs",
+    "political representation",
+    "IPU",
+    "World Bank",
+    "SDG 5.5",
+    "elections",
+    "Rwanda",
+    "parliaments"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "World Bank World Development Indicators, CC BY 4.0; original source: Inter-Parliamentary Union (IPU), Parline (indicator SG.GEN.PARL.ZS).",
+      "path": "https://datacatalog.worldbank.org/public-licenses#cc-by"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank, World Development Indicators: Proportion of seats held by women in national parliaments (%), SG.GEN.PARL.ZS (source: Inter-Parliamentary Union)",
+      "path": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS"
+    },
+    {
+      "title": "Inter-Parliamentary Union, Parline: global data on national parliaments",
+      "path": "https://data.ipu.org/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 400,
+    "gate": {
+      "resources": {
+        "countries": {
+          "key": [
+            "iso3",
+            "year"
+          ],
+          "minRows": 5000
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "regions",
+      "path": "data/regions.csv",
+      "title": "Women's share of parliamentary seats for the world, regions and income groups, one row per group and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "World, World Bank region, income group or other World Bank aggregate."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "World Bank aggregate code (WLD = world)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "women_seats_pct",
+            "type": "number",
+            "description": "Seats held by women, per cent of all seats in lower or single houses (World Bank average of member countries)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries",
+      "path": "data/countries.csv",
+      "title": "Women's share of seats in each country's national parliament, one row per country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "iso3",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, as the World Bank names it."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "women_seats_pct",
+            "type": "number",
+            "description": "Seats held by women in the lower or single house of the national parliament, per cent of all seats."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World Bank region."
+          },
+          {
+            "name": "income_group",
+            "type": "string",
+            "description": "World Bank income group."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-and-regions",
+      "title": "Women hold 27% of the world's parliamentary seats, up from 12% in 1997",
+      "description": "Seats held by women in lower or single houses of national parliaments, per cent, world and regions, 1997-2025.",
+      "resources": [
+        "regions"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": {
+              "field": "code",
+              "oneOf": [
+                "WLD",
+                "LCN",
+                "ECS",
+                "NAC",
+                "SSF",
+                "EAS",
+                "MEA",
+                "SAS"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(datum.women_seats_pct)",
+            "as": "pct"
+          },
+          {
+            "calculate": "toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "datum.code == 'MEA' ? 'Middle East and North Africa' : datum.group",
+            "as": "Group"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                1997,
+                2025
+              ]
+            },
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 8
+            }
+          },
+          "y": {
+            "field": "pct",
+            "type": "quantitative",
+            "axis": {
+              "title": "Seats held by women (%)"
+            }
+          },
+          "color": {
+            "field": "Group",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Latin America & Caribbean",
+              "Europe & Central Asia",
+              "North America",
+              "World",
+              "Sub-Saharan Africa",
+              "East Asia & Pacific",
+              "Middle East and North Africa",
+              "South Asia"
+            ]
+          },
+          "strokeWidth": {
+            "condition": {
+              "test": "datum.code == 'WLD'",
+              "value": 4
+            },
+            "value": 1.5
+          },
+          "tooltip": [
+            {
+              "field": "Group",
+              "type": "nominal"
+            },
+            {
+              "field": "yr",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "pct",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Women (%)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
