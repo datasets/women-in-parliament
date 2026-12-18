@@ -215,13 +215,6 @@
               "South Asia"
             ]
           },
-          "strokeWidth": {
-            "condition": {
-              "test": "datum.code == 'WLD'",
-              "value": 4
-            },
-            "value": 1.5
-          },
           "tooltip": [
             {
               "field": "Group",
