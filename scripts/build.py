@@ -58,7 +58,7 @@ def main():
         w.writerows(rows_c)
     with open(ROOT / "data" / "regions.csv", "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["group", "code", "year", "women_seats_pct"])
+        w.writerow(["area", "code", "year", "women_seats_pct"])
         w.writerows(rows_r)
     print(f"{len(rows_c)} country rows, {len(rows_r)} group rows, {min(r[2] for r in rows_c)}-{max(r[2] for r in rows_c)}; WDI updated {meta.get('lastupdated')}")
 

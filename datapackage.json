@@ -64,7 +64,7 @@
         ],
         "fields": [
           {
-            "name": "group",
+            "name": "area",
             "type": "string",
             "description": "World, World Bank region, income group or other World Bank aggregate."
           },
@@ -165,8 +165,8 @@
             "as": "pct"
           },
           {
-            "calculate": "datum.code == 'MEA' ? 'Middle East, N. Africa, Afghanistan, Pakistan' : datum.group",
-            "as": "Group"
+            "calculate": "datum.code == 'MEA' ? 'Middle East, N. Africa, Afghanistan, Pakistan' : datum.area",
+            "as": "Area"
           },
           {
             "calculate": "datum.code == 'MEA' ? 'Middle East and North Africa' : datum.group",
@@ -201,7 +201,7 @@
             }
           },
           "color": {
-            "field": "Group",
+            "field": "Area",
             "type": "nominal",
             "title": null,
             "sort": [
@@ -217,8 +217,9 @@
           },
           "tooltip": [
             {
-              "field": "Group",
-              "type": "nominal"
+              "field": "Area",
+              "type": "nominal",
+              "title": "Area"
             },
             {
               "field": "yr",
