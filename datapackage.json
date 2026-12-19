@@ -212,7 +212,7 @@
             ],
             "legend": {
               "orient": "bottom",
-              "columns": 2,
+              "columns": 1,
               "labelLimit": 500
             }
           },
