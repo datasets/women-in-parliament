@@ -182,10 +182,7 @@
             "field": "yr",
             "type": "quantitative",
             "scale": {
-              "domain": [
-                1997,
-                2025
-              ]
+              "domainMin": 1997
             },
             "axis": {
               "title": null,
