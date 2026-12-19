@@ -155,8 +155,7 @@
                 "NAC",
                 "SSF",
                 "EAS",
-                "MEA",
-                "SAS"
+                "MEA"
               ]
             }
           },
@@ -209,9 +208,13 @@
               "World",
               "Sub-Saharan Africa",
               "East Asia & Pacific",
-              "Middle East, N. Africa, Afghanistan, Pakistan",
-              "South Asia"
-            ]
+              "Middle East, N. Africa, Afghanistan, Pakistan"
+            ],
+            "legend": {
+              "orient": "bottom",
+              "columns": 2,
+              "labelLimit": 500
+            }
           },
           "tooltip": [
             {
