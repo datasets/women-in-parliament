@@ -4,7 +4,7 @@ Women hold 27% of the seats in the world's national parliaments, up from 12% in 
 
 - **At least half the seats are held by women** in Rwanda (64%), Cuba (56%), Nicaragua (55%), Bolivia (51%), Mexico (50%), Andorra and the United Arab Emirates (50%).
 - **Latin America leads the regions** with 37%, ahead of Europe and Central Asia (32%) and North America (30%); South Asia is lowest at 11%, and the Middle East and North Africa (with Afghanistan and Pakistan) at 17%.
-- **Among large democracies the gap is wide**: the UK (41%), France (36%), Germany (32%) and the US (29%), against Japan (16%) and India (14%).
+- **Among large democracies the gap is wide**: the UK (40%), France (36%), Germany (32%) and the US (29%), against Japan (16%) and India (14%).
 - **21 countries still have fewer than 10% women members.**
 
 ## Data
